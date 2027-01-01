@@ -1,1 +1,16 @@
-{"dependencies":{"ws":"^8.18.0"},"description":"Server multiplayer WebSocket FIVEC FFA (sinkronisasi posisi pemain)","engines":{"node":">=18"},"main":"server.js","name":"fivec-ffa-multiplayer-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
+{
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "description": "Server multiplayer WebSocket FIVEC FFA v2 (posisi, animasi, tembakan, damage, chat)",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "fivec-ffa-multiplayer-server",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "2.0.0"
+}
